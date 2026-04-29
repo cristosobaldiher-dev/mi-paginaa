@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <div id="inicioModal" class="modal">
+  <div class="modal-contenido">
+    <h2>Bienvenido a Negro Ébano Rápido</h2>
+    <p>PUNTO DE PARTIDA :3</p>
+    <p>↓↓ Pregunta inicial ↓↓</p>
+    <p>¿Cómo podemos organizar y gestionar de manera eficiente la información de una tienda de galletas utilizando una base de datos?</p>
+    <p>🤔¿Que sabemos??🤔</p>
+    <p>Puede ser una oportunidad ya que</p>
+    <p>•	Las galletas se pueden hacer de diferentes sabores</p>
+    <p>•	Se pueden vender en paquetes o individuales</p>
+    <p>•	Necesitamos ingrediente, precios y presentación </p> 
+    <button onclick="entrar()">CONTINUAR</button>
+  </div>
+</div>
+
+<div id="segundaVentana" class="modal" style="display:none;">
+  <div class="modal-contenido">
+    <h2>Otra ventana</h2>
+    <p>Esta es una ventana extra 😎</p>
+    <button onclick="cerrarVentana()">Cerrar</button>
+  </div>
+</div>
+    
+
+    <div class="contenedor">
+        <h1>Bienvenido a Negro Ébano Rápido</h1>
+        <p>Black precisión, infinite power </p>
+        <p>↓↓INTEGRANTES↓↓</p>
+        <p>Yara Yaxalen Segura Vazquez</p>
+        <P>Cristobal Diaz Hernandez</P>
+        <a href="https://docs.google.com/spreadsheets/d/17V_zHX6dStC-kDf67VPvfdS9SorC7LPw/edit?usp=drive_link&ouid=115320933591554462528&rtpof=true&sd=true" class="boton-redireccion">Diagra de gantt</a>
+        <a href="https://docs.google.com/document/d/1lPRLYEqbQpbJw7UZYUfSbMrDxDvcB94s/edit?usp=drive_link&ouid=115320933591554462528&rtpof=true&sd=true" class="boton-redireccion2">Documentacion y diagrama de flujo</a>
+        <a href="https://drive.google.com/file/d/18lI-dzI5u3bDqXv9v-OvIwtWAEtmVe_M/view?usp=drive_link" class="boton-redireccion3">Access</a>
+        <a href="https://docs.google.com/document/d/1IYhjmQT4YD_qu_17U9JbKG-PjYUdLprX/edit?usp=drive_link&ouid=115320933591554462528&rtpof=true&sd=true"class="boton-redireccion4">archivo word</a>
+
+    </div>
+
+    <script>
+function entrar() {
+  document.getElementById("inicioModal").style.display = "none";
+}
+</script>
+<script>
+function entrar() {
+  document.getElementById("inicioModal").style.display = "none";
+}
+
+function abrirVentana() {
+  document.getElementById("segundaVentana").style.display = "flex";
+}
+
+function cerrarVentana() {
+  document.getElementById("segundaVentana").style.display = "none";
+}
+</script>
+
+</body>
+</html>
+
+</body>
+</html>
